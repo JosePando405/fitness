@@ -39,6 +39,7 @@ export function AuthProvider({ children }) {
     setToken(result.token);
   };
 
+
   const logout = () => setToken(null);
 
   const value = { token, register, login, logout };
